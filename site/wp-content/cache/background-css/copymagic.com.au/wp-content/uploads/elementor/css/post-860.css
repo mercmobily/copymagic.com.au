@@ -1,0 +1,34 @@
+.elementor-860 .elementor-element.elementor-element-e921fbe:not(.elementor-motion-effects-element-type-background), .elementor-860 .elementor-element.elementor-element-e921fbe > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:var(--wpr-bg-de121d39-0ca9-4fb2-b45c-e945649a9abe);background-position:center center;background-repeat:no-repeat;background-size:cover;}.elementor-860 .elementor-element.elementor-element-e921fbe > .elementor-container{min-height:300px;}.elementor-860 .elementor-element.elementor-element-e921fbe{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-860 .elementor-element.elementor-element-e921fbe > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-860 .elementor-element.elementor-element-e2d4dd4 > .elementor-widget-wrap > .elementor-widget:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute){margin-block-end:0px;}.elementor-860 .elementor-element.elementor-element-71ff02f{text-align:center;}.elementor-860 .elementor-element.elementor-element-71ff02f .elementor-heading-title{font-size:48px;font-weight:700;text-transform:uppercase;color:#FFFFFF;}.elementor-860 .elementor-element.elementor-element-768287c{font-size:16px;color:#FFFFFF;}.elementor-860 .elementor-element.elementor-element-768287c a{color:#FFFFFF;}.elementor-860 .elementor-element.elementor-element-a2e7b0a > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:center;align-items:center;}.elementor-860 .elementor-element.elementor-element-a2e7b0a:not(.elementor-motion-effects-element-type-background), .elementor-860 .elementor-element.elementor-element-a2e7b0a > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:var(--wpr-bg-924c22f2-1ae1-43eb-abc4-fe477af02940);background-position:center center;background-repeat:no-repeat;background-size:cover;}.elementor-860 .elementor-element.elementor-element-a2e7b0a{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;padding:80px 0px 90px 0px;}.elementor-860 .elementor-element.elementor-element-a2e7b0a > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-860 .elementor-element.elementor-element-0ef1237 > .elementor-element-populated{margin:0px 20px 0px 50px;--e-column-margin-right:20px;--e-column-margin-left:50px;}.elementor-860 .elementor-element.elementor-element-d5d9286 .elementor-heading-title{font-family:"Permanent Marker", Sans-serif;letter-spacing:1.5px;color:#E68632;}.elementor-860 .elementor-element.elementor-element-59d81f0 .elementor-heading-title{font-family:"Sofia Pro", Sans-serif;font-size:50px;font-weight:700;text-transform:uppercase;}.elementor-860 .elementor-element.elementor-element-96bd283{font-weight:300;}.elementor-860 .elementor-element.elementor-element-e9ea271 > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:center;align-items:center;}.elementor-860 .elementor-element.elementor-element-e9ea271:not(.elementor-motion-effects-element-type-background), .elementor-860 .elementor-element.elementor-element-e9ea271 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#FAFAFA;}.elementor-860 .elementor-element.elementor-element-e9ea271 > .elementor-container{max-width:950px;}.elementor-860 .elementor-element.elementor-element-e9ea271{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;padding:50px 0px 50px 0px;}.elementor-860 .elementor-element.elementor-element-e9ea271 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-860 .elementor-element.elementor-element-50e71bc img{opacity:0.35;}.elementor-860 .elementor-element.elementor-element-50e71bc:hover img{opacity:1;}.elementor-860 .elementor-element.elementor-element-3b6d8a8 img{opacity:0.35;}.elementor-860 .elementor-element.elementor-element-3b6d8a8:hover img{opacity:1;}:root{--page-title-display:none;}@media(max-width:767px){.elementor-860 .elementor-element.elementor-element-71ff02f .elementor-heading-title{font-size:34px;}.elementor-860 .elementor-element.elementor-element-a2e7b0a{padding:30px 0px 30px 0px;}.elementor-860 .elementor-element.elementor-element-0ef1237 > .elementor-element-populated{margin:15px 15px 15px 15px;--e-column-margin-right:15px;--e-column-margin-left:15px;}.elementor-860 .elementor-element.elementor-element-f313c31{width:50%;}.elementor-860 .elementor-element.elementor-element-3af261e{width:50%;}.elementor-860 .elementor-element.elementor-element-ed0705d{width:50%;}.elementor-860 .elementor-element.elementor-element-dc2c862{width:50%;}}/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Sofia Pro';
+	font-style: normal;
+	font-weight: 300;
+	font-display: auto;
+	src: url(/wp-content/uploads/2024/04/SofiaPro-Light.eot);
+	src: url('/wp-content/uploads/2024/04/SofiaPro-Light.eot?#iefix') format('embedded-opentype'),
+		url(/wp-content/uploads/2024/04/SofiaPro-Light.woff2) format('woff2'),
+		url(/wp-content/uploads/2024/04/SofiaPro-Light.woff) format('woff'),
+		url(/wp-content/uploads/2024/04/SofiaPro-Light.ttf) format('truetype');
+}
+@font-face {
+	font-family: 'Sofia Pro';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url(/wp-content/uploads/2024/04/SofiaPro.eot);
+	src: url('/wp-content/uploads/2024/04/SofiaPro.eot?#iefix') format('embedded-opentype'),
+		url(/wp-content/uploads/2024/04/SofiaPro.woff2) format('woff2'),
+		url(/wp-content/uploads/2024/04/SofiaPro.woff) format('woff'),
+		url(/wp-content/uploads/2024/04/SofiaPro.ttf) format('truetype');
+}
+@font-face {
+	font-family: 'Sofia Pro';
+	font-style: normal;
+	font-weight: 600;
+	font-display: auto;
+	src: url(/wp-content/uploads/2024/04/SofiaPro-Bold.eot);
+	src: url('/wp-content/uploads/2024/04/SofiaPro-Bold.eot?#iefix') format('embedded-opentype'),
+		url(/wp-content/uploads/2024/04/SofiaPro-Bold.woff2) format('woff2'),
+		url(/wp-content/uploads/2024/04/SofiaPro-Bold.woff) format('woff'),
+		url(/wp-content/uploads/2024/04/SofiaPro-Bold.ttf) format('truetype');
+}
+/* End Custom Fonts CSS */

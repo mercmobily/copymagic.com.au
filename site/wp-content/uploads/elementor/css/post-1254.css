@@ -1,0 +1,37 @@
+.elementor-kit-1254{--e-global-color-primary:#47D6E8;--e-global-color-secondary:#1E73BE;--e-global-color-text:#23242C;--e-global-color-accent:#61CE70;--e-global-typography-primary-font-family:"Sofia Pro";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;color:#23242C;font-family:"Sofia Pro", Sans-serif;}.elementor-kit-1254 button,.elementor-kit-1254 input[type="button"],.elementor-kit-1254 input[type="submit"],.elementor-kit-1254 .elementor-button{background-color:#47D6E8;color:#FFFFFF;}.elementor-kit-1254 button:hover,.elementor-kit-1254 button:focus,.elementor-kit-1254 input[type="button"]:hover,.elementor-kit-1254 input[type="button"]:focus,.elementor-kit-1254 input[type="submit"]:hover,.elementor-kit-1254 input[type="submit"]:focus,.elementor-kit-1254 .elementor-button:hover,.elementor-kit-1254 .elementor-button:focus{background-color:#0E0E12;color:#FFFFFF;}.elementor-kit-1254 e-page-transition{background-color:#FFBC7D;}.elementor-kit-1254 a{color:#23242C;}.elementor-kit-1254 a:hover{color:#47D6E8;font-family:"Sofia Pro", Sans-serif;}.elementor-kit-1254 h1{color:#23242C;font-family:"Sofia Pro", Sans-serif;font-weight:700;}.elementor-kit-1254 h2{color:#23242C;font-weight:700;}.elementor-kit-1254 h3{color:#23242C;font-weight:700;}.elementor-kit-1254 h4{color:#23242C;font-weight:700;}.elementor-kit-1254 h5{color:#23242C;font-weight:700;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1250px;}.e-con{--container-max-width:1250px;}{}h1.entry-title{display:var(--page-title-display);}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start custom CSS */body {
+    overflow-x:hidden;
+}/* End custom CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Sofia Pro';
+	font-style: normal;
+	font-weight: 300;
+	font-display: auto;
+	src: url('/wp-content/uploads/2024/04/SofiaPro-Light.eot');
+	src: url('/wp-content/uploads/2024/04/SofiaPro-Light.eot?#iefix') format('embedded-opentype'),
+		url('/wp-content/uploads/2024/04/SofiaPro-Light.woff2') format('woff2'),
+		url('/wp-content/uploads/2024/04/SofiaPro-Light.woff') format('woff'),
+		url('/wp-content/uploads/2024/04/SofiaPro-Light.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Sofia Pro';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('/wp-content/uploads/2024/04/SofiaPro.eot');
+	src: url('/wp-content/uploads/2024/04/SofiaPro.eot?#iefix') format('embedded-opentype'),
+		url('/wp-content/uploads/2024/04/SofiaPro.woff2') format('woff2'),
+		url('/wp-content/uploads/2024/04/SofiaPro.woff') format('woff'),
+		url('/wp-content/uploads/2024/04/SofiaPro.ttf') format('truetype');
+}
+@font-face {
+	font-family: 'Sofia Pro';
+	font-style: normal;
+	font-weight: 600;
+	font-display: auto;
+	src: url('/wp-content/uploads/2024/04/SofiaPro-Bold.eot');
+	src: url('/wp-content/uploads/2024/04/SofiaPro-Bold.eot?#iefix') format('embedded-opentype'),
+		url('/wp-content/uploads/2024/04/SofiaPro-Bold.woff2') format('woff2'),
+		url('/wp-content/uploads/2024/04/SofiaPro-Bold.woff') format('woff'),
+		url('/wp-content/uploads/2024/04/SofiaPro-Bold.ttf') format('truetype');
+}
+/* End Custom Fonts CSS */
